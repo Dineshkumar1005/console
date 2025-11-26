@@ -19,7 +19,7 @@ namespace ConsoleApp1
         static void Main(string[] args)
         {
             int result = Maths.Add(5, 10);
-            Console.WriteLine($"The sum is: {result}");
+            Console.WriteLine($"The sum  value is: {result}");
         }
     }
 }
